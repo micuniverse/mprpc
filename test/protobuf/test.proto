@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+package fixbug;
+//C++要加option，要不然服务类不生成,如果是java则将
+//cc改为java
+option cc_generic_services = true;
+
+//定义了 RPC 调用中传输的数据结构
+//每个字段都有唯一的编号（1, 2, 3...），用于序列化
+message ResultCode
+{
+    int32 errcode=1;
+    bytes errmsg = 2;
+}
+
+message LoginRequest
+{
+    bytes name =1;
+    bytes pwd = 2;
+}
+
+message LoginResponse
+{
+    ResultCode result = 1;
+    bool success = 2;
+}

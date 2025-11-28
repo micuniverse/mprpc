@@ -1,0 +1,2 @@
+19:11:42 => first log message!19:11:42 => /home/wang/mprpc/mprpc/example/callee/friendservice.cc:main:4919:14:49 => first log message!
+19:14:49 => /home/wang/mprpc/mprpc/example/callee/friendservice.cc:main:49
